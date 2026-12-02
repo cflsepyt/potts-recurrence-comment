@@ -1,0 +1,4 @@
+Eq. (38) of Wang             e1^2 = beta e1: False  e1 e2 e1 = e1: False  [e1, Sz] = 0: True
+standard, beta=1.4142        e1^2 = beta e1: True   e1 e2 e1 = e1: True   [e1, Sz] = 0: True
+standard, beta=1.7321        e1^2 = beta e1: True   e1 e2 e1 = e1: True   [e1, Sz] = 0: True
+standard, beta=2.0000        e1^2 = beta e1: True   e1 e2 e1 = e1: True   [e1, Sz] = 0: True

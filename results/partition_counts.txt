@@ -1,0 +1,2 @@
+spin basis: 15 partitions, 7 reflection-symmetric, symmetric sector dimension 11
+FK basis  : 14 partitions, 6 reflection-symmetric, symmetric sector dimension 10
